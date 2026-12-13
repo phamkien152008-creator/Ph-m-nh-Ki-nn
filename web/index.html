@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phạm Đình Kiên – Trang giới thiệu bản thân</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="avatar.svg" alt="Ảnh đại diện của Phạm Đình Kiên" width="140" height="140">
+    <h1>Phạm Đình Kiên</h1>
+    <p class="sub">Sinh viên – MSSV 261231576</p>
+    <nav>
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#ky-nang">Kỹ năng</a>
+      <a href="#lich-hoc">Lịch học</a>
+      <a href="#lien-he">Liên hệ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="gioi-thieu">
+      <h2>Giới thiệu</h2>
+      <p>Xin chào, mình là Phạm Đình Kiên. Mình đang học học phần về Mạng máy tính và Internet, quan tâm đến lập trình web, mạng máy tính và an toàn thông tin.</p>
+      <p>Trang web này được xây dựng bằng HTML5 và CSS trong bài thực hành số 4.</p>
+    </section>
+
+    <section id="ky-nang">
+      <h2>Kỹ năng và sở thích</h2>
+      <ul>
+        <li>HTML5, CSS cơ bản</li>
+        <li>Sử dụng lệnh mạng: ipconfig, ping, tracert, nslookup</li>
+        <li>Mô phỏng mạng với Cisco Packet Tracer</li>
+        <li>Tìm kiếm và kiểm chứng thông tin trên Internet</li>
+      </ul>
+    </section>
+
+    <section id="lich-hoc">
+      <h2>Lịch học trong tuần</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Thời khóa biểu mẫu (cập nhật theo lịch thực tế)</caption>
+          <thead>
+            <tr><th>Thứ</th><th>Môn học</th><th>Hình thức</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Hai</td><td>Tin học cơ sở</td><td>Lý thuyết</td></tr>
+            <tr><td>Tư</td><td>Thực hành mạng máy tính</td><td>Phòng máy</td></tr>
+            <tr><td>Sáu</td><td>Tự học – nhóm học tập</td><td>Trực tuyến</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Liên kết hữu ích: <a href="https://www.utc.edu.vn" target="_blank" rel="noopener">Website nhà trường</a> |
+         <a href="https://www.netacad.com" target="_blank" rel="noopener">Cisco Networking Academy</a></p>
+    </section>
+
+    <section id="lien-he">
+      <h2>Liên hệ</h2>
+      <form action="mailto:email-cua-ban@example.com" method="post" enctype="text/plain">
+        <label for="ten">Họ và tên</label>
+        <input type="text" id="ten" name="ten" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="nd">Nội dung</label>
+        <textarea id="nd" name="noidung" rows="4" required></textarea>
+
+        <button type="submit">Gửi</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Phạm Đình Kiên – Bài thực hành 4</p>
+  </footer>
+</body>
+</html>
